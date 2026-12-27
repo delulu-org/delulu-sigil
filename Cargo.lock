@@ -179,8 +179,8 @@ dependencies = [
 
 [[package]]
 name = "dad-local-core"
-version = "1.0.0"
-source = "git+https://github.com/delulu-org/dad-sdk-local?tag=v1.0.0#5b3915149878b53ef19fe62656842b167109e572"
+version = "2.0.0"
+source = "git+https://github.com/delulu-org/dad-sdk-local?tag=v2.0.0#d73bd79c92f6b54c23090e1a9d151e5aca933b17"
 dependencies = [
  "serde",
  "serde_json",

@@ -79,6 +79,6 @@ If you already have a private key outside the repo (e.g. `C:\Users\Sparsho\.delu
 ## Notes
 - The signature binds `sha256` and `download_url` inside the manifest. Any change invalidates the signature.
 - Domain separation: `dad-local-manifest-v1\0` prefix.
-- Uses `dad-local-core` from `https://github.com/delulu-org/dad-sdk-local` at tag `v1.0.0`.
+- Uses `dad-local-core` from `https://github.com/delulu-org/dad-sdk-local` at tag `v2.0.0`.
 - Windows only for signing/keygen (Credential Manager). Verification can work with pubkeys on other platforms.
 - No telemetry, no network calls except when using git deps/Cargo.
